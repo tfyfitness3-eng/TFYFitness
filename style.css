@@ -1,0 +1,277 @@
+body{
+    background: linear-gradient(to bottom, #0d0d0d, #1b1b1b);
+    color: white;
+    font-family: "Anton", sans-serif;
+    text-align: center;
+    margin: 0;
+}
+
+  h1{
+
+    font-size:110px;
+
+    color:white;
+
+    margin-bottom:20px;
+
+    letter-spacing:4px;
+
+     
+
+}
+ .logo{
+
+    font-size:40px;
+
+    color:white;
+
+    letter-spacing:2px;
+
+    margin:0;
+
+}
+
+  p{
+
+    font-size:30px;
+
+    line-height:1.5;
+
+    max-width:700px;
+
+    color:#dddddd;
+
+}
+
+  button{
+
+    margin-top:40px;
+
+    padding:20px 60px;
+
+    background:#ff1e1e;
+
+    color:white;
+
+    border:none;
+
+    border-radius:10px;
+
+    font-size:24px;
+
+    font-family:"Anton",sans-serif;
+
+    letter-spacing:1px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+  button:hover{
+
+    transform:translateY(-4px);
+
+    background:white;
+
+    color:#ff1e1e;
+
+}
+
+
+hr{
+    width:70%;
+    border:1px solid red;
+    margin:60px auto;
+}
+
+  .hero{
+
+    height:90vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:40px;
+
+}
+nav{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px 60px;
+
+}
+ul{
+
+    display:flex;
+
+    list-style:none;
+
+    gap:30px;
+
+}
+a{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-size:20px;
+
+}
+ a:hover{
+
+    color:#ff1e1e;
+
+}
+html{
+    scroll-behavior: smooth;
+}
+
+nav{
+    position: sticky;
+    top:0;
+    background:#0d0d0d;
+    z-index:1000;
+}
+
+ #schedule{
+
+    padding:100px 20px;
+
+}
+
+#schedule h2{
+
+    font-size:60px;
+    margin-bottom:10px;
+
+}
+
+#schedule p{
+
+    margin-top:0;
+    margin-left:auto;
+    margin-right:auto;
+
+}
+
+.schedule-box{
+
+    background:#181818;
+
+    padding:40px;
+
+    border-radius:15px;
+
+    max-width:600px;
+
+    margin:auto;
+
+}
+
+#join{
+
+    padding:100px 20px;
+
+}
+
+
+#join h2{
+
+    font-size:60px;
+
+}
+
+
+#join p{
+
+    margin:auto;
+
+}
+
+#contact{
+
+    padding:100px 20px;
+
+}
+
+
+#contact h2{
+
+    font-size:60px;
+
+}
+
+
+#contact p{
+
+    font-size:25px;
+
+}
+
+.welcome{
+
+    font-size:50px;
+    color:#ff1e1e;
+    margin-bottom:20px;
+    letter-spacing:2px;
+
+}
+
+@media (max-width: 768px){
+
+    nav{
+        flex-direction:column;
+        padding:20px;
+    }
+
+    ul{
+        flex-direction:column;
+        gap:15px;
+        padding:0;
+    }
+
+    h1{
+        font-size:60px;
+    }
+
+    .logo{
+        font-size:32px;
+        margin-bottom:20px;
+    }
+
+    p{
+        font-size:22px;
+        max-width:90%;
+    }
+
+    button{
+        padding:15px 40px;
+        font-size:20px;
+    }
+
+    #schedule h2,
+    #join h2,
+    #contact h2{
+        font-size:42px;
+    }
+
+    .welcome{
+        font-size:34px;
+    }
+
+}
